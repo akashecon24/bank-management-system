@@ -6,4 +6,4 @@ This project is a simple Bank Management System implemented using a linked list 
 
 #Data Structure The system uses a linked list to manage the accounts. Each node in the linked list represents a bank account and contains the following information:
 
-Account Number Account Holder’s Name Account Balance
+Account Number Account Holder’s Name Account Balance 
